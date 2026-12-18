@@ -1,0 +1,18 @@
+{
+  "title": "DeFormer",
+  "description": "Split a song into 12 instrument stems: drums, bass, vocals, piano, acoustic and electric guitar, wind, pitched percussion, keys, sitar, SFX and strings https://github.com/facebookresearch/DeFormer",
+  "icon": "icon.png",
+  "links": [{
+    "title": "DeFormer (Meta)",
+    "links": [{
+      "title": "Project page",
+      "value": "https://facebookresearch.github.io/DeFormer/"
+    }, {
+      "title": "Paper",
+      "value": "https://arxiv.org/pdf/2612.27220"
+    }, {
+      "title": "Checkpoints",
+      "value": "https://huggingface.co/facebook/DeFormer"
+    }]
+  }]
+}

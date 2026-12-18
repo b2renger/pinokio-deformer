@@ -1,0 +1,4 @@
+# Web UI dependencies. DeFormer's own dependencies come from app/pyproject.toml,
+# torch/torchaudio are installed by torch.js.
+gradio
+huggingface_hub
